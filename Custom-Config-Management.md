@@ -1,7 +1,7 @@
 # Connecting to a custom config management Server in BWCE
 Open the Bussiness Works (BW) studio. Go to file and select the plug-in project from the list. Provide it a suitable name e.g. **com.tibco.bwce.profile.sample** in this case. After the project is created successfully, right click on the src folder of the project to create a new package e.g. com.tibco.bwce.profile.sample and right-click on this package to create a new Java class e.g. **CustomConfigManagement** with the main method. Import **com.tibco.bwce.profile.resolver** package in this class and write the custom config management code here with the help of the helper class.
 
-[[images/custom.png]]
+[[custom.png]]
 
 The helper class that is provided in the package com.tibco.bwce.profile.resolver for the users is called **ProfileResolverHelper**.
 This class has two methods: 
@@ -63,6 +63,6 @@ The next step is to make changes in the setup.sh script present in the scripts f
 
 Go to the section where the classpath for java is defined in the setup.sh script. Add the name of the new package with the custom config management code in the classpath and also replace the name of the main class with the newly created main class .i.e. if the name of the previous main class was Resolver and was accessed as com.tibco.bwce.profile.resolver.Resolver, then replace the name of the main class Resolver with the new main class CustomConfigManagement as com.tibco.bwce.profile.sample.CustomConfigManagement in the docker script setup.sh.
 
-[[images/script.png]]
+[[script.png]]
 
 Save the changes made and use the new runtime zip and the new setup.sh script to deploy applications on docker and connect to a custom config server of your choice.

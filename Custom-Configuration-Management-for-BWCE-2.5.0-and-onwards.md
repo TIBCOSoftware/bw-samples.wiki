@@ -58,4 +58,4 @@ While deploying the sample application, make sure to set the value of the proper
 
          **-e BW_JAVA_OPTS="-Dbw.application.config.management.type=custom"**
 
-**Note:** Migrating from BWCE-2.4.5 to BWCE-2.5.0 will require the user to follow the new template for connecting to a custom configuration management server. The implementation for fetching the values of the desired properties and putting these values in the valueMap<String, string> should now be placed under the getExternalApplicationProperties() method as shown in this sample. 
+**Note:** Migrating from BWCE-2.4.5 to BWCE-2.5.0 will require the user to follow the new template for connecting to a custom configuration management server. The implementation for fetching the values of the desired properties and putting these values in the valueMap<String, string> should now be placed under the getPropValues() method as shown in this sample. The tmpMap in the earlier implementation now refers to the valueMap and serves the same purpose. 

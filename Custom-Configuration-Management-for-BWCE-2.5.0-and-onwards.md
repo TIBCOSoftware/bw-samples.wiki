@@ -22,7 +22,7 @@ Following is a code snippet of the implementation of a custom configuration mana
         }
         return valueMap;
     }
-    public Map<String, String> getPropValues(Map<String, String> valueMap)
+    private Map<String, String> getPropValues(Map<String, String> valueMap)
             throws Exception {
         try {
             Properties props = new Properties();
